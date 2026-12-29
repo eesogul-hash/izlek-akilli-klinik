@@ -117,7 +117,7 @@ export const sorular = [
   ['Yanımda biri gelebilir mi?', 'Can someone come with me?', 'Evet. Bir yakınınız görüşmeye katılabilir. EKG sırasında bekleme alanında oturması istenebilir.', 'Yes. One companion can join the consultation. They may be asked to wait outside during the ECG.'],
   ['Randevumu nasıl değiştiririm?', 'How do I change my appointment?', 'Randevudan 2 saat öncesine kadar ücretsiz değiştirebilirsiniz. 0212 555 01 00’ı arayın ya da iletişim formunu kullanın.', 'You can change it free of charge up to 2 hours before. Call 0212 555 01 00 or use the contact form.']
 ];
-const bilgi = (i, ad, deger, sinif = '') => `<div class="${sinif}">${Array.isArray(i) ? ikon(i[0], 'genis') + ikon(i[1], 'dar') : ikon(i)}<div><dt>${ad}</dt><dd>${deger}</dd></div></div>`;
+const bilgi = (i, ad, deger, sinif = '') => `<div class="${sinif}"><dt>${Array.isArray(i) ? ikon(i[0], 'genis') + ikon(i[1], 'dar') : ikon(i)}<span>${ad}</span></dt><dd>${deger}</dd></div>`;
 
 export const kardiyoloji = `    <section class="bolum-hero sis" style="--rota:var(--b-kardiyoloji)" aria-labelledby="bolum-baslik">
       <div class="kap bolum-hero-ic">

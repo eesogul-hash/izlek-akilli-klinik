@@ -39,6 +39,7 @@
   .rota-bilgisi { margin: 14px 1.4% 0; padding: 14px 28px; border-radius: var(--kose-buyuk); min-height: 84px; }
   .rota-bilgisi dl { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); }
   .rota-bilgisi dd { font: var(--h3); }
+  :lang(en) .rota-bilgisi dl { grid-template-columns: 1fr max-content 1fr; column-gap: 28px; }
 }
 @media (min-width: 1080px) {
   .hero-ic { display: grid; grid-template-columns: 5fr 7fr; gap: var(--aralik); padding: 44px 0 64px; }
@@ -159,8 +160,8 @@
 .bolum-plan { display: none; }
 .bilgi-seridi { border-bottom: 1px solid var(--cizgi); }
 .bilgi-seridi dl { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding-block: 14px 12px; }
-.bilgi-seridi dl > div { display: flex; align-items: center; gap: 10px; min-height: 56px; }
-.bilgi-seridi .ikon { color: var(--patlican); }
+.bilgi-seridi dl > div { position: relative; display: flex; flex-direction: column; justify-content: center; min-height: 56px; padding-left: 34px; }
+.bilgi-seridi .ikon { position: absolute; left: 0; top: 50%; transform: translateY(-50%); color: var(--patlican); }
 .bilgi-seridi dt { font: var(--kucuk); color: var(--gri-metin); }
 .bilgi-seridi dd { font: var(--etiket); }
 .randevu-karti { padding-top: 24px; }
@@ -217,7 +218,7 @@
   .bolum-hero { overflow: hidden; }
   .bolum-hero .giris { margin-top: 20px; max-width: 520px; }
   .bilgi-seridi dl { grid-template-columns: repeat(4, 1fr); gap: var(--aralik); padding: 0; }
-  .bilgi-seridi dl > div { min-height: 104px; gap: 14px; }
+  .bilgi-seridi dl > div { min-height: 104px; padding-left: 42px; }
   .bilgi-seridi .ikon { width: 28px; height: 28px; }
   .bilgi-seridi dd { font: var(--govde-kalin); }
   .bolum-govde { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); grid-template-areas: "icerik kart"; column-gap: 10.5%; padding-top: 88px; align-items: start; }
@@ -369,6 +370,23 @@ fieldset { border: 0; min-width: 0; }
 .yok-cizim .varis { animation: varis var(--gecis) var(--yol) var(--egri) both; transform-box: fill-box; transform-origin: center; }
 @media (max-width: 479px) { .yok .btn { width: 100%; } }
 @media (min-width: 1080px) { .yok-ic { grid-template-columns: 1fr 1fr; gap: var(--aralik); align-items: center; min-height: 640px; } }
+
+/* JavaScript doldurana kadar yer ayir: sayfa acilirken icerik kaymaz (CLS) */
+.gunler:empty { min-height: 64px; }
+.randevu-karti .saatler:empty { min-height: 106px; }
+.hekim-secenekleri:empty { min-height: 312px; }
+.gun-adlari:empty { min-height: 20px; }
+.gun-izgarasi:empty { min-height: 236px; }
+#saat-alani:empty { min-height: 298px; }
+#ay-adi:empty::before, .bilet-ust dd:empty::before { content: "\00a0"; }
+@media (min-width: 768px) { .hekim-secenekleri:empty { min-height: 96px; } }
+@media (min-width: 1080px) {
+  .gunler:empty { min-height: 76px; }
+  .randevu-karti .saatler:empty { min-height: 152px; }
+  .hekim-secenekleri:empty { min-height: 104px; }
+  .gun-izgarasi:empty { min-height: 256px; }
+  #saat-alani:empty { min-height: 282px; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   .plan .yol, .plan .varis, .yok-cizim .yol, .yok-cizim .varis { animation: none; }
