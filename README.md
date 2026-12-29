@@ -4,7 +4,7 @@ Hastayı şikâyetinden muayene odasına kadar tek bir çizgiyle yönlendiren ak
 
 Grafik Animasyon dersi final projesidir. Klinik, hekimler, saatler ve tahlil değerleri kurgusaldır.
 
-**Canlı site:** adres, yayından sonra bu satıra ve deponun *About* bölümüne eklenir.
+**Canlı site:** https://eesogul-hash.github.io/izlek-akilli-klinik/
 
 ## Sayfalar
 
