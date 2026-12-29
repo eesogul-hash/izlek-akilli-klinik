@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title data-en="Book a visit online | İzlek Smart Clinic">Online randevu al | İzlek Akıllı Klinik</title>
+  <meta name="description" content="Hekiminizi, gününüzü ve saatinizi seçin, giriş kodunuzu alın. 2 saat öncesine kadar ücretsiz iptal." data-en-content="Choose your doctor, day and time and get your entry code. Free cancellation up to 2 hours before.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="İzlek Akıllı Klinik">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Online randevu al | İzlek Akıllı Klinik" data-en-content="Book a visit online | İzlek Smart Clinic">
+  <meta property="og:description" content="Hekiminizi, gününüzü ve saatinizi seçin, giriş kodunuzu alın. 2 saat öncesine kadar ücretsiz iptal." data-en-content="Choose your doctor, day and time and get your entry code. Free cancellation up to 2 hours before.">
+
+  <meta property="og:image" content="assets/img/og-izlek.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Klinik kat planında kapıdan Kardiyoloji odasına giden mandalina rengi çizgi" data-en-content="Clinic floor plan with an orange line from the door to Cardiology">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#4B1E55">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/fira-sans-extrabold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fira-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/temel.css">
+  <link rel="stylesheet" href="assets/css/bilesenler.css">
+  <link rel="stylesheet" href="assets/css/sayfalar.css">
+  <script>
+    /* Secili dil Ingilizceyse metinler cevrilene kadar sayfayi gosterme */
+    try {
+      var d = new URLSearchParams(location.search).get('lang') || localStorage.getItem('izlek-dil');
+      if (d === 'en') { document.documentElement.classList.add('dil-bekle'); setTimeout(function () { document.documentElement.classList.remove('dil-bekle'); }, 1500); }
+    } catch (e) {}
+  </script>
+  <script src="assets/js/veri.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/form.js" defer></script>
+  <script src="assets/js/randevu.js" defer></script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Ana sayfa",
+          "item": "/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Randevu al",
+          "item": "/randevu.html"
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body data-sayfa="randevu">
+  <a class="atla" href="#icerik" data-en="Skip to content">İçeriğe geç</a>
+  <header class="header">
+    <div class="kap header-ic">
+      <a class="logo" href="index.html" aria-label="İzlek Akıllı Klinik, ana sayfa" data-en-aria-label="İzlek Smart Clinic, home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="8" fill="#4B1E55"/><path d="M10 33V22a5 5 0 0 1 5-5h9a5 5 0 0 0 5-5" fill="none" stroke="#FF7A2F" stroke-width="6" stroke-linecap="round"/><circle cx="29" cy="10" r="5" fill="#fff"/></svg>
+        <span><b>İzlek</b><small data-en="Smart Clinic">Akıllı Klinik</small></span>
+      </a>
+      <nav class="nav" id="menu" aria-label="Ana menü" data-en-aria-label="Main menu">
+        <div>
+          <button class="bolum-ac" type="button" aria-expanded="false" aria-controls="bolum-paneli"><span data-en="Departments">Bölümler</span><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.500l6 6 6-6"/></svg></button>
+          <div class="panel" id="bolum-paneli" hidden>
+            <div class="kap">
+              <ul>
+                <li><a href="kardiyoloji.html"><span class="renk" style="--r:var(--b-kardiyoloji)"></span><span><b data-en="Cardiology">Kardiyoloji</b><span class="kucuk" data-en="Ground floor, Rooms 4-7">Zemin kat, Oda 4-7</span></span><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 6l6 6-6 6"/></svg></a></li>
+                <li><a href="randevu.html?bolum=dahiliye"><span class="renk" style="--r:var(--b-dahiliye)"></span><span><b data-en="Internal medicine">Dahiliye</b><span class="kucuk" data-en="Ground floor, Rooms 1-3">Zemin kat, Oda 1-3</span></span><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 6l6 6-6 6"/></svg></a></li>
+                <li><a href="randevu.html?bolum=goruntuleme"><span class="renk" style="--r:var(--b-goruntuleme)"></span><span><b data-en="Imaging">Görüntüleme</b><span class="kucuk" data-en="Ground floor, Room 8">Zemin kat, Oda 8</span></span><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 6l6 6-6 6"/></svg></a></li>
+                <li><a href="randevu.html?bolum=laboratuvar"><span class="renk" style="--r:var(--b-laboratuvar)"></span><span><b data-en="Laboratory">Laboratuvar</b><span class="kucuk" data-en="Ground floor, Room 2">Zemin kat, Oda 2</span></span><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 6l6 6-6 6"/></svg></a></li>
+                <li><a href="randevu.html?bolum=goz"><span class="renk" style="--r:var(--b-goz)"></span><span><b data-en="Eye clinic">Göz</b><span class="kucuk" data-en="Ground floor, Rooms 9-10">Zemin kat, Oda 9-10</span></span><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 6l6 6-6 6"/></svg></a></li>
+                <li><a href="randevu.html?bolum=ortopedi"><span class="renk" style="--r:var(--b-ortopedi)"></span><span><b data-en="Orthopaedics">Ortopedi</b><span class="kucuk" data-en="First floor, Rooms 12-14">1. kat, Oda 12-14</span></span><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 6l6 6-6 6"/></svg></a></li>
+              </ul>
+              <div class="yardim-kutusu">
+                <p class="h3" style="margin:0" data-en="Not sure which department?">Hangi bölüm, emin değil misiniz?</p>
+                <p data-en="Describe your complaint and we will suggest one.">Şikâyetinizi yazın, size uygun bölümü önerelim.</p>
+                <a class="btn" href="index.html#sikayet"  data-en="Suggest one">Bölüm öner</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="nav-linkler">
+          <a class="nav-link" href="index.html#hekimler"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.500 20.500c.5-4.200 3.600-6.500 7.500-6.500s7 2.300 7.500 6.500"/></svg><span data-en="Doctors">Hekimler</span></a>
+          <a class="nav-link" href="index.html#sonuclar"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.800h8.500L19 7.300v13.900H6z"/><path d="M9 16.500l2.300-3 2 1.800L16 11.500"/></svg><span data-en="My results">Sonuçlarım</span></a>
+          <a class="nav-link" href="iletisim.html"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.500h3.800l1.700 4.600-2.200 1.600a12.500 12.500 0 0 0 6 6l1.600-2.200 4.600 1.700V19a1.700 1.700 0 0 1-1.800 1.700C10.600 20.200 3.800 13.400 3.300 5.300A1.700 1.700 0 0 1 5 3.500z"/></svg><span data-en="Contact">İletişim</span></a>
+          <a class="btn" href="randevu.html"  data-en="Book a visit">Randevu al</a>
+        </div>
+      </nav>
+      <div class="dil" role="group" aria-label="Dil seçimi" data-en-aria-label="Language">
+        <button type="button" data-dil="tr" aria-pressed="true" lang="tr" aria-label="Türkçe">TR</button>
+        <button type="button" data-dil="en" aria-pressed="false" lang="en" aria-label="English">EN</button>
+      </div>
+      <a class="btn btn-kucuk" href="randevu.html" aria-current="page" data-en="Book a visit">Randevu al</a>
+      <button class="menu-ac" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü" data-en-aria-label="Menu"><svg class="ikon ac" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 6.500h17M3.500 12h17M3.500 17.500h17"/></svg><svg class="ikon kapat" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.500 5.500l13 13M18.500 5.500l-13 13"/></svg></button>
+    </div>
+  </header>
+  <main id="icerik" tabindex="-1">
+    <div class="kap randevu-baslik">
+      <nav aria-label="Sayfa yolu" data-en-aria-label="Breadcrumb"><ol class="kirinti"><li><a href="index.html" data-en="Home">Ana sayfa</a></li><li><span aria-current="page" data-en="Book a visit">Randevu al</span></li></ol></nav>
+      <h1 class="h1-ic" id="randevu-h1" data-en="Complete your booking">Randevunuzu tamamlayın</h1>
+      <ol class="adim-cubugu" aria-label="Randevu adımları" data-en-aria-label="Booking steps">
+        <li class="tamam"><span class="durak"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 12.800 9.700 18 19.500 7"/></svg></span><a href="index.html#bolumler" data-en="Department">Bölüm</a></li>
+        <li class="tamam"><span class="durak"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 12.800 9.700 18 19.500 7"/></svg></span><a href="#hekim-secimi" data-en="Doctor and time">Hekim ve saat</a></li>
+        <li aria-current="step"><span class="durak">3</span><b data-en="Your details">Bilgileriniz ve onay</b></li>
+      </ol>
+    </div>
+    <div class="sis randevu-zemin">
+      <div class="kap randevu-ic">
+        <form class="randevu-formu" id="randevu-formu" novalidate>
+          <fieldset id="hekim-secimi"><legend class="h3" data-en="Doctor">Hekim</legend><div class="hekim-secenekleri"></div></fieldset>
+          <div class="takvim-saat">
+            <section class="takvim" aria-labelledby="ay-adi">
+              <div class="takvim-ust"><h2 class="h3" id="ay-adi" aria-live="polite"></h2><div><button type="button" id="ay-geri" aria-label="Önceki ay" data-en-aria-label="Previous month"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 6l-6 6 6 6"/></svg></button><button type="button" id="ay-ileri" aria-label="Sonraki ay" data-en-aria-label="Next month"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.500 6l6 6-6 6"/></svg></button></div></div>
+              <div class="gun-adlari" aria-hidden="true"></div>
+              <div class="gun-izgarasi" role="group" aria-labelledby="ay-adi"></div>
+            </section>
+            <section class="gun-saatleri" aria-labelledby="gun-adi"><h2 class="h3" id="gun-adi" aria-live="polite"></h2><div id="saat-alani"></div></section>
+          </div>
+          <section class="bilgiler" aria-labelledby="bilgi-baslik">
+            <h2 class="h3" id="bilgi-baslik" data-en="Your details">Bilgileriniz</h2>
+            <div class="iki-alan">
+              <div class="alan"><label for="ad" data-en="Full name">Ad soyad</label><input class="girdi" id="ad" name="ad" type="text" autocomplete="name" required placeholder="Deniz Kaya" aria-describedby="ad-hata"><p class="hata-metni" id="ad-hata"></p></div>
+              <div class="alan"><label for="tel" data-en="Mobile phone">Cep telefonu</label><input class="girdi" id="tel" name="tel" type="tel" inputmode="numeric" autocomplete="tel-national" required placeholder="05XX XXX XX XX" aria-describedby="tel-hata tel-ipucu"><p class="hata-metni" id="tel-hata"></p><p class="ipucu" id="tel-ipucu" data-en="We send your entry code to this number.">Giriş kodunuzu bu numaraya göndeririz.</p></div>
+            </div>
+            <div class="onay-satiri"><label class="secenek"><input type="checkbox" id="kvkk" name="kvkk" required aria-describedby="kvkk-hata"><span data-en="I have read the privacy notice.">Aydınlatma metnini okudum.</span></label><button class="metin-btn" type="button" data-diyalog="aydinlatma" data-en="Read it">Metni oku</button></div>
+            <p class="hata-metni" id="kvkk-hata"></p>
+            <label class="secenek"><input type="checkbox" role="switch" name="sms" checked><span data-en="Remind me by SMS one day before">Randevudan bir gün önce SMS ile hatırlat</span></label>
+          </section>
+          <p class="mesaj mesaj-hata" id="form-hata" role="alert" hidden></p>
+          <div class="form-eylem"><a class="btn btn-ikincil" href="kardiyoloji.html" id="geri-don" data-en="Go back">Geri dön</a><button class="btn" type="submit" id="onayla" data-en="Confirm booking">Randevuyu onayla</button></div>
+        </form>
+        <section class="randevu-formu basari" id="basari" tabindex="-1" aria-labelledby="basari-baslik" hidden>
+          <span class="basari-ikon"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 12.800 9.700 18 19.500 7"/></svg></span>
+          <h2 class="h2" id="basari-baslik" data-en="Your visit is booked">Randevunuz alındı</h2>
+          <p class="giris" id="basari-ozet"></p>
+          <p class="kod"><span data-en="Your entry code">Giriş kodunuz</span><b id="basari-kod"></b></p>
+          <p class="metin" data-en="Scan this code at the door and follow the line. This is a student project, no real booking or SMS is created.">Kapıda bu kodu okutun, çizgiyi izleyin. Bu bir öğrenci projesidir, gerçek randevu ya da SMS oluşmaz.</p>
+          <div class="eylemler"><a class="btn" href="index.html"  data-en="Back to home">Ana sayfaya dön</a><a class="btn btn-ikincil" href="randevu.html"  data-en="Book another visit">Yeni randevu al</a></div>
+        </section>
+        <aside class="bilet-alani" aria-labelledby="bilet-baslik">
+          <div class="bilet">
+            <div class="bilet-ust"><h2 class="h3" id="bilet-baslik" data-en="Your visit">Randevunuz</h2>
+              <dl><div><dt data-en="Department">Bölüm</dt><dd id="b-bolum"></dd></div><div><dt data-en="Doctor">Hekim</dt><dd id="b-hekim"></dd></div><div><dt data-en="Day">Gün</dt><dd id="b-gun"></dd></div><div><dt data-en="Time">Saat</dt><dd id="b-saat"></dd></div><div><dt data-en="Location">Yer</dt><dd id="b-yer"></dd></div></dl>
+            </div>
+            <div class="bilet-alt"><h3 class="kalin" id="bilet-yol" data-en="From the door to your room">Kapıdan odanıza</h3><svg class="plan mini" id="bilet-plani" data-hedef="kard" viewBox="0 0 690 520" width="690" height="520" role="img" aria-label="Kat planı: kapıdan randevu odanıza giden yol" data-en-aria-label="Floor plan: the way from the door to your room">
+          <rect x="10" y="10" width="670" height="500" rx="10" fill="#fff"/>
+          <g><path class="oda o-lab" d="M180 10H20a10 10 0 0 0-10 10v200h170z"/><path class="oda o-kard" d="M180 10h200v210H180z"/><path class="oda o-gor" d="M380 10h160v210H380z"/><path class="oda o-goz" d="M540 10h130a10 10 0 0 1 10 10v200H540z"/><path class="oda o-dah" d="M530 300h150v200a10 10 0 0 1-10 10H530z"/><path class="oda o-kars" d="M380 300h150v210H380z"/></g>
+          <g class="esya"><rect x="30" y="34" width="90" height="22" rx="4"/><rect x="30" y="70" width="22" height="70" rx="4"/><rect x="340" y="104" width="26" height="86" rx="6"/><rect x="200" y="34" width="60" height="22" rx="4"/><circle cx="496" cy="66" r="32"/><rect x="484" y="66" width="24" height="78" rx="6"/><rect x="560" y="34" width="26" height="70" rx="4"/><rect x="632" y="60" width="30" height="30" rx="15"/><rect x="34" y="462" width="34" height="30" rx="6"/><rect x="34" y="392" width="34" height="30" rx="6"/><rect x="80" y="462" width="34" height="30" rx="6"/><rect x="80" y="392" width="34" height="30" rx="6"/><rect x="126" y="462" width="34" height="30" rx="6"/><rect x="126" y="392" width="34" height="30" rx="6"/><rect x="172" y="462" width="34" height="30" rx="6"/><rect x="172" y="392" width="34" height="30" rx="6"/><rect x="218" y="462" width="34" height="30" rx="6"/><path d="M404 352h84a22 22 0 0 1 22 22v44h-26v-34a8 8 0 0 0-8-8h-72z"/><rect x="560" y="420" width="46" height="74" rx="8"/><rect x="636" y="376" width="26" height="62" rx="4"/></g>
+          <path class="duvar" d="M300 510H20a10 10 0 0 1-10-10V20a10 10 0 0 1 10-10h650a10 10 0 0 1 10 10v480a10 10 0 0 1-10 10H380M180 10v210M380 10v210M540 10v210M10 220h58M122 220h131M307 220h126M487 220h96M637 220h43M530 300v210M380 510V430M380 370v-70h90M530 300h50M634 300h46M10 300h140M260 300h40v60M300 440v70"/>
+          <text class="etiket-lab" x="114" y="88" data-en="Laboratory">Laboratuvar</text><text x="280" y="88" data-en="Cardiology">Kardiyoloji</text><text class="etiket-gor" x="460" y="176" data-en="Imaging">Görüntüleme</text><text class="etiket-goz" x="610" y="176" data-en="Eye">Göz</text><text x="125" y="348" data-en="Waiting">Bekleme</text><text x="455" y="470" data-en="Reception">Karşılama</text><text class="etiket-dah" x="600" y="352" data-en="Internal">Dahiliye</text>
+          <g class="rota r-kard"><path class="yol" d="M340 516V286a26 26 0 0 0-26-26H306a26 26 0 0 1-26-26V142"/><g class="varis"><circle cx="280" cy="134" r="22" fill="#2A1431"/><path d="M271 134l6 7 12-13" fill="none" stroke="#fff" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+          <g class="rota r-lab"><path class="yol" d="M340 516V286a26 26 0 0 0-26-26H121a26 26 0 0 1-26-26V142"/><g class="varis"><circle cx="95" cy="134" r="22" fill="#2A1431"/><path d="M86 134l6 7 12-13" fill="none" stroke="#fff" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+          <g class="rota r-gor"><path class="yol" d="M340 516V286a26 26 0 0 1 26-26H434a26 26 0 0 0 26-26V142"/><g class="varis"><circle cx="460" cy="134" r="22" fill="#2A1431"/><path d="M451 134l6 7 12-13" fill="none" stroke="#fff" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+          <g class="rota r-goz"><path class="yol" d="M340 516V286a26 26 0 0 1 26-26H584a26 26 0 0 0 26-26V142"/><g class="varis"><circle cx="610" cy="134" r="22" fill="#2A1431"/><path d="M601 134l6 7 12-13" fill="none" stroke="#fff" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+          <g class="rota r-dah"><path class="yol" d="M340 516V286a26 26 0 0 1 26-26H581a26 26 0 0 1 26 26V320"/><g class="varis"><circle cx="607" cy="328" r="22" fill="#2A1431"/><path d="M598 328l6 7 12-13" fill="none" stroke="#fff" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+          <g class="rota r-kars"><path class="yol" d="M340 516V426a26 26 0 0 1 26-26H428"/><g class="varis"><circle cx="436" cy="400" r="22" fill="#2A1431"/><path d="M427 400l6 7 12-13" fill="none" stroke="#fff" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+        </svg><p class="kucuk" id="kat-notu" hidden data-en="The room is on the first floor. Take the lift next to reception.">Oda 1. katta. Karşılamanın yanındaki asansörü kullanın.</p></div>
+          </div>
+          <p class="kucuk" data-en="You can cancel or change your visit free of charge up to 2 hours before.">Randevunuzu 2 saat öncesine kadar ücretsiz iptal edebilir ya da değiştirebilirsiniz.</p>
+        </aside>
+      </div>
+    </div>
+    <dialog class="diyalog" id="aydinlatma" aria-labelledby="aydinlatma-baslik">
+      <h2 class="h3" id="aydinlatma-baslik" data-en="Privacy notice">Aydınlatma metni</h2>
+      <p data-en="This site is a student project. What you type is not sent to or stored on any server, and it is gone when you close the page.">Bu site bir öğrenci projesidir. Forma yazdıklarınız hiçbir sunucuya gönderilmez ve kaydedilmez, sayfayı kapattığınızda silinir.</p>
+      <p data-en="Only your language choice is stored in your browser.">Tarayıcınızda yalnızca dil seçiminiz saklanır.</p>
+      <button class="btn" type="button" data-kapat data-en="Close">Kapat</button>
+    </dialog>
+  </main>
+  <footer class="footer">
+    <div class="kap">
+      <div class="footer-ic">
+        <div>
+          <a class="logo" href="index.html" aria-label="İzlek Akıllı Klinik, ana sayfa" data-en-aria-label="İzlek Smart Clinic, home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="8" fill="#6E4A78"/><path d="M10 33V22a5 5 0 0 1 5-5h9a5 5 0 0 0 5-5" fill="none" stroke="#FF7A2F" stroke-width="6" stroke-linecap="round"/><circle cx="29" cy="10" r="5" fill="#fff"/></svg>
+        <span><b>İzlek</b><small data-en="Smart Clinic">Akıllı Klinik</small></span>
+      </a>
+          <p class="slogan" data-en="The clinic that shows you the way from the door to the exam room.">Kapıdan muayene odasına kadar yolunu gösteren klinik.</p>
+        </div>
+        <div>
+          <h2 data-en="Clinic">Klinik</h2>
+          <ul>
+            <li><a href="index.html#bolumler" data-en="Departments">Bölümler</a></li>
+            <li><a href="index.html#hekimler" data-en="Doctors">Hekimler</a></li>
+            <li><a href="iletisim.html" data-en="Contact">İletişim</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 data-en="Patients">Hasta</h2>
+          <ul>
+            <li><a href="randevu.html" data-en="Book a visit">Randevu al</a></li>
+            <li><a href="index.html#sonuclar" data-en="My results">Sonuçlarım</a></li>
+            <li><a href="kardiyoloji.html#sorular" data-en="Common questions">Sık sorulanlar</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 data-en="Get in touch">Bize ulaşın</h2>
+          <ul>
+            <li><a href="tel:+902125550100">0212 555 01 00</a></li>
+            <li><a href="mailto:iletisim@izlekklinik.com">iletisim@izlekklinik.com</a></li>
+            <li><span data-en="Weekdays 08:00-19:00">Hafta içi 08.00-19.00</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="not" data-en="© 2026 İzlek Smart Clinic. A student project, not a real healthcare provider.">© 2026 İzlek Akıllı Klinik. Öğrenci projesidir, gerçek bir sağlık kuruluşu değildir.</p>
+    </div>
+  </footer>
+</body>
+</html>
