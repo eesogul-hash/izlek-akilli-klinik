@@ -1,0 +1,106 @@
+/* Izlek - tasarim degiskenleri. Stil rehberindeki butun degerler yalnizca burada durur. */
+:root {
+  /* Renk: ana ve ikincil */
+  --patlican: #4B1E55;
+  --mandalina: #FF7A2F;
+  --murekkep: #2A1431;
+  --mandalina-acik: #FFE6D8;
+
+  /* Renk: notrler */
+  --beyaz: #FFFFFF;
+  --sis: #F4F0F6;
+  --cizgi: #D8CEDD;
+  --gri-metin: #665A6C;
+
+  /* Renk: durum ve yardimci */
+  --hover: #34123C;
+  --odak: #FFB48A;
+  --alan-kenari: #8D8093;
+  --pasif-zemin: #E9E1ED;
+  --pasif-metin: #7A6E80;
+  --hata: #B4213A;
+  --aralikta: #8FCDB9;
+  --koyuda-metin: #D9CDE0;
+  --koyuda-cizgi: #6E4A78;
+
+  /* Renk: bolum cizgileri, acik zemin */
+  --b-kardiyoloji: #D62F4B;
+  --b-dahiliye: #1E8A6E;
+  --b-goruntuleme: #3D6BD6;
+  --b-laboratuvar: #A8690A;
+  --b-goz: #0B8397;
+  --b-ortopedi: #8A5A3B;
+
+  /* Renk: bolum cizgileri, koyu zemin */
+  --bk-kardiyoloji: #FF6B82;
+  --bk-dahiliye: #4CC9A6;
+  --bk-goruntuleme: #8FB0FF;
+  --bk-laboratuvar: #F2B84B;
+  --bk-goz: #4FD0E3;
+  --bk-ortopedi: #D9A27C;
+
+  /* Tipografi: once mobil degerler */
+  --font: "Fira Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --h1: 800 38px/41px var(--font);
+  --h1-ic: 800 32px/36px var(--font);
+  --h2: 700 26px/32px var(--font);
+  --h3: 600 19px/26px var(--font);
+  --giris: 400 16px/24px var(--font);
+  --govde: 400 16px/24px var(--font);
+  --govde-kalin: 600 17px/28px var(--font);
+  --etiket: 600 16px/24px var(--font);
+  --saat: 500 16px/24px var(--font);
+  --kucuk: 400 14px/20px var(--font);
+  --h1-aralik: -.7px;
+  --h2-aralik: -.5px;
+
+  /* Bosluk */
+  --b1: 4px;
+  --b2: 8px;
+  --b3: 12px;
+  --b4: 16px;
+  --b5: 24px;
+  --b6: 32px;
+  --b7: 40px;
+  --b8: 64px;
+  --b9: 112px;
+  --bolum-arasi: 64px;
+
+  /* Izgara */
+  --icerik: 1200px;
+  --aralik: 24px;
+  --kenar: 20px;
+
+  /* Kose ve olcu */
+  --kose: 6px;
+  --kose-buyuk: 12px;
+  --buton: 52px;
+  --buton-kucuk: 44px;
+  --dokunma: 44px;
+  --cizgi-kalin: 16px;
+  --header: 68px;
+
+  /* Hareket */
+  --hizli: 160ms;
+  --gecis: 280ms;
+  --yol: 900ms;
+  --egri: cubic-bezier(.3, .7, .2, 1);
+}
+
+@media (min-width: 768px) {
+  :root { --kenar: 40px; }
+}
+
+@media (min-width: 1080px) {
+  :root {
+    --h1: 800 60px/62px var(--font);
+    --h1-ic: 800 48px/54px var(--font);
+    --h2: 700 38px/44px var(--font);
+    --h3: 600 22px/28px var(--font);
+    --giris: 400 20px/32px var(--font);
+    --govde: 400 17px/28px var(--font);
+    --h1-aralik: -1.2px;
+    --bolum-arasi: 112px;
+    --header: 88px;
+  }
+}
