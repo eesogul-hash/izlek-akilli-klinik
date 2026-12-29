@@ -1,0 +1,18 @@
+# İzlek Akıllı Klinik
+
+> Hastayı şikâyetinden muayene odasına kadar tek bir çizgiyle yönlendiren akıllı klinik sitesi. Türkçe ve İngilizce. Kurgusal bir öğrenci projesidir, gerçek bir sağlık kuruluşu değildir; saatler, hekimler ve tahlil değerleri örnektir.
+
+## Sayfalar
+- [Ana sayfa](/): şikâyetten bölüm önerisi, kat planı, bölümler, hekimler, örnek tahlil sonucu
+- [Kardiyoloji](/kardiyoloji.html): ne zaman gelinir, 40 dakikalık muayenenin aşamaları, hazırlık, sık sorulanlar
+- [Randevu al](/randevu.html): hekim, gün ve saat seçimi
+- [İletişim](/iletisim.html): form, telefon, çalışma saatleri
+
+## Temel bilgiler
+- Bölümler: Kardiyoloji (Zemin kat, Oda 4-7); Dahiliye (Zemin kat, Oda 1-3); Görüntüleme (Zemin kat, Oda 8); Laboratuvar (Zemin kat, Oda 2); Göz (Zemin kat, Oda 9-10); Ortopedi (1. kat, Oda 12-14)
+- Çalışma saatleri: hafta içi 08.00-19.00
+- İptal: randevudan 2 saat öncesine kadar ücretsiz
+- Bölüm önerisi tanı değildir. Acil durumda 112 aranmalıdır.
+
+## English
+İzlek is a fictional smart clinic made as a student project. Every page has an English version: add ?lang=en to the address.
